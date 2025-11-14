@@ -1,0 +1,71 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;600&display=swap');
+
+:root {
+  --morandi-blue: #8CA6A3;
+  --light-gray: #F1F1F1;
+  --dust-blue: #AFC1C4;
+  --soft-gold: #D8C3A5;
+  --text-dark: #3E3E3E;
+}
+
+html, body {
+  font-family: 'Noto Sans TC', sans-serif;
+  margin: 0;
+  color: var(--text-dark);
+  background-color: var(--light-gray);
+  scroll-behavior: smooth;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #4a5d73;
+  text-shadow: 2px 2px 8px rgba(74, 93, 115, 0.4);
+  text-align: center;
+  margin-top: 100px;
+}
+
+section {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  padding: 40px;
+  margin: 60px auto;
+  max-width: 1500px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section h2 {
+  text-align: center;
+  font-size: 1.8em;
+  margin-bottom: 20px;
+  color: #333;
+  border-bottom: 3px solid #8bc34a;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* header & footer */
+header {
+  background: rgba(140,166,163,0.95);
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.nav { display:flex; justify-content:space-between; align-items:center; padding:15px 50px; }
+.nav .logo { color:white; font-weight:600; font-size:1.3rem; }
+.nav ul { list-style:none; margin:0; padding:0; }
+.nav ul li { display:inline-block; margin-left:25px; }
+.nav ul li a { color:white; text-decoration:none; font-weight:500; transition:0.3s; }
+.nav ul li a:hover { color:var(--soft-gold); }
+
+footer {
+  background: var(--morandi-blue);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+}
+

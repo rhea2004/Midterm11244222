@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>徐婕瑄 - 個人介紹</title>
+
+  <!-- 主樣式：全站共用 -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- 各 section 獨立樣式 -->
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/skill.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/experience.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/protfolio.css">
+</head>
+
+<body>
+  <!-- 導覽列 -->
+  <header>
+    <nav class="nav">
+      <div class="logo">多媒體期中個人網站</div>
+      <ul>
+        <li><a href="#home">首頁</a></li>
+        <li><a href="#about">關於我</a></li>
+        <li><a href="#skills">專業技能</a></li>
+        <li><a href="#experience">經歷</a></li>
+        <li><a href="#portfolio">作品集</a></li>
+        <li><a href="#contact">聯絡我</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 首頁 -->
+  <section id="home" class="section home">
+    <div class="intro">
+      <h1>你好，我是 <span>徐婕瑄</span></h1>
+      <p>我對 <strong>網頁設計</strong>、<strong>資料分析</strong> 與 <strong>使用者體驗</strong> 特別感興趣，  
+         喜歡把技術與美感結合，做出既實用又有設計感的作品。</p>
+      <p>目前正在學習 HTML、CSS、JavaScript，也在練習用 MySQL跟n8n。  
+         希望未來能成為能寫程式又懂設計的創作者。</p>
+    </div>
+  </section>
+
+  <!-- 關於我 -->
+  <section id="about">
+    <h2>關於我</h2>
+
+    <div class="about-image">
+      <img src="pic/124.jpg" alt="我的照片">
+      <p class="about-intro">你好，自我介紹一下。我叫徐婕瑄目前是中原資管大三生。
+      </p>
+      <p>下面是我的一些興趣個性等等的介紹</p>
+    </div>
+
+    <div class="about-content">
+      <div class="about-hobbies">
+        <h3>興趣</h3>
+        <ul>
+          <li data-hobby="reading">閱讀</li>
+          <li data-hobby="movies">欣賞電影</li>
+          <li data-hobby="photography">攝影</li>
+          <li data-hobby="music">聽音樂</li>
+        </ul>
+      </div>
+
+      <div class="hobby-detail" id="hobbyDetail">
+        <p>← 將滑鼠移到左邊看看輪播~</p>
+      </div>
+
+      <div class="about-other">
+        <h3>個性</h3>
+        <p>安靜、認真、喜歡獨處</p>
+        <p>盡責、認真、努力爭取最好的成績</p>
+        <p>義不容辭、喜歡當負責規畫指導的角色</p>
+        <h3>Slogan</h3>
+        <blockquote>
+          「在開始做一件事之前，並不需要多麼崇高的動機，只需要一點好奇心就可以了。」<br>
+          — 出自《排球少年》
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 專業技能 -->
+ <section id="skills" class="section skills">
+  <h2>專業技能</h2>
+
+  <!-- 上半部：圈圈技能 -->
+  <div class="skills-container circle-skills">
+    <div class="skill">
+      <div class="circle" data-percentage="75"><span>0%</span></div>
+      <p>Python / Java<br><small>具備邏輯與應用開發能力</small></p>
+    </div>
+    <div class="skill">
+      <div class="circle" data-percentage="70"><span>0%</span></div>
+      <p>資料庫管理<br><small>熟悉 MySQL 與資料表設計</small></p>
+    </div>
+    <div class="skill">
+      <div class="circle" data-percentage="65"><span>0%</span></div>
+      <p>前端開發<br><small>了解 HTML / CSS / JS 網頁設計</small></p>
+    </div>
+  </div>
+
+  <!-- 下半部：技能卡片 -->
+  <div class="skills-cards">
+    <div class="skill-card">
+      <img src="pic/workflow.png" alt="管理圖示">
+      <div class="card-text">
+        <h3>管理與邏輯思維</h3>
+        <p>修習管理學與專案規劃課程，能從系統角度思考並制定策略。</p>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <img src="pic/statistics.png" alt="資料分析圖示">
+      <div class="card-text">
+        <h3>資料分析與報表</h3>
+        <p>能運用 Excel 與資料視覺化工具整理具結論性的分析報告。</p>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <img src="pic/round-table.png" alt="團隊合作圖示">
+      <div class="card-text">
+        <h3>團隊合作與溝通</h3>
+        <p>課程專案中負責程式與簡報部分，能有效協作與表達想法。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- 經歷 -->
+  <section id="experience" class="section experience">
+  <h2>過去經歷</h2>
+  <div class="timeline">
+
+    <!-- 2025 -->
+    <div class="timeline-item left">
+      <div class="timeline-date">2025</div>
+      <div class="timeline-content">
+        <h3>臺北秋季程式設計節｜城市通微服務（n8n）</h3>
+        <p>參與市政相關 API 串接與流程自動化，使用 n8n 建置微服務流程，專案進行中。</p>
+      </div>
+    </div>
+
+    <!-- 2024 -->
+    <div class="timeline-item right">
+      <div class="timeline-date">2024</div>
+      <div class="timeline-content">
+        <h3>富邦銀行｜顧客資料處理（大二暑假）</h3>
+        <p>負責顧客資料輸入與整理，熟悉金融產業的作業流程，增強細節管理能力。</p>
+      </div>
+    </div>
+
+    <!-- 2023 -->
+    <div class="timeline-item left">
+      <div class="timeline-date">2023</div>
+      <div class="timeline-content">
+        <h3>美聯社工讀（大一暑假）</h3>
+        <p>協助門市運作、顧客服務與現場問題處理，提升溝通與應對能力。</p>
+      </div>
+    </div>
+
+    <!-- 2022 -->
+    <div class="timeline-item right">
+      <div class="timeline-date">2022</div>
+      <div class="timeline-content">
+        <h3>資料庫期末專案：圖書館管理系統</h3>
+        <p>設計 ERD、建立資料庫，完成借閱與後台管理流程，熟悉 SQL 與正規化。</p>
+      </div>
+    </div>
+
+    <!-- 2021 -->
+    <div class="timeline-item left">
+      <div class="timeline-date">2021</div>
+      <div class="timeline-content">
+        <h3>銀髮族 VR 體驗活動（管理學）</h3>
+        <p>規劃流程並協助銀髮族使用 VR 裝置，理解科技如何提升生活品質。</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+  <!-- 作品集 -->
+<section id="portfolio" class="section portfolio">
+  <h2>作品集</h2>
+
+  <div class="coverflow-container">
+
+    <div class="coverflow">
+      <!-- 左邊小圖 -->
+      <div class="coverflow-item left">
+        <img src="pic/n8n.jpg" alt="作品1">
+      </div>
+
+      <!-- 中間主要 -->
+      <div class="coverflow-item active">
+        <img src="pic/銀髮.png" alt="作品2">
+      </div>
+
+      <!-- 右邊小圖 -->
+      <div class="coverflow-item right">
+        <img src="pic/資料庫.png" alt="作品3">
+      </div>
+    </div>
+
+    <!-- ✨ 底部介紹卡片（固定位置） ✨ -->
+    <div class="coverflow-info">
+      <h3 id="workTitle">VR 銀髮族互動活動</h3>
+      <p id="workDesc">大一｜使用 VR 互動設計，協助銀髮族體驗科技。</p>
+    </div>
+
+    <!-- 左右按鈕 -->
+    <div class="coverflow-controls">
+      <button id="prevWork">←</button>
+      <button id="nextWork">→</button>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+  <!-- 聯絡 -->
+  <section id="contact" class="section contact">
+    <h2>聯絡我</h2>
+    <p>Phone：<a href="tel:0903322709">0903-322-709</a></p>
+    <p>Email：<a href="mailto:rheahsu2023@gmail.com">rheahsu2023@gmail.com</a></p>
+    <p>IG：<a href="https://instagram.com/rheashur" target="_blank">@rheashur</a></p>
+ 
+  </section>
+
+  <footer>
+    <p>© 2025 徐婕瑄 | 11244222 資管三乙</p>
+  </footer>
+
+  <!-- JS 檔案引入 -->
+  <script src="js/main.js"></script>
+  <script src="js/skills.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/protfolio.js"></script>
+</body>
+</html>
+
+</body>
+</html>

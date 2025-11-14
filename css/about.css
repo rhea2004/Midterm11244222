@@ -1,0 +1,230 @@
+#about {
+  background: #F8F8F8;
+  padding: 60px 10%;
+}
+
+#about h2 {
+  color: var(--morandi-blue);
+  width: 8%;
+  text-align: left;
+  margin-bottom: 50px;
+}
+
+/* 上半：照片 + 一句簡介 */
+.about-image {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.about-image img {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.about-image img:hover { transform: scale(1.05); }
+
+.about-intro {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #444;
+}
+
+/* 下半內容：興趣 + 其他 */
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* 左側興趣互動 */
+.about-hobbies { flex: 1; min-width: 280px; }
+.about-hobbies ul { list-style:none; padding:0; }
+.about-hobbies li {
+  background: #f1f1f1;
+  margin: 10px 0;
+  padding: 10px 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.about-hobbies li:hover {
+  background: linear-gradient(90deg, #d8e9f0, #a7c8da);
+  transform: translateX(5px);
+}
+
+/* 右側圖片輪播 */
+.hobby-detail {
+  flex: 1;
+  min-height: 260px;
+  background: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hobby-slideshow {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.hobby-slideshow img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.hobby-slideshow img.active {
+  opacity: 1;
+}
+
+/* 右側其他介紹 */
+.about-other {
+  flex: 1;
+  min-width: 280px;
+  line-height: 1.8;
+}
+
+.about-other blockquote {
+  background: #f9f9f9;
+  border-left: 5px solid #8bc34a;
+  padding: 10px 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-style: italic;
+}
+
+/* RWD */
+@media (max-width: 768px) {
+  #about { padding: 40px 20px; }
+  .about-content { flex-direction: column; align-items: center; gap: 30px; }
+  .about-hobbies, .about-other { width: 100%; }
+}
+
+.hobby-slideshow {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hobby-slideshow img {
+  width: 100%;
+  display: none;
+  border-radius: 12px;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.hobby-slideshow img.active {
+  display: block;
+}
+
+.hobby-text {
+  text-align: center;
+  margin-top: 10px;
+  color: #666;
+  font-size: 1rem;
+}
+
+/* 控制互動區整體排版 */
+#hobbyDetail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  max-width: 600px; /* 避免太寬 */
+  margin: 0 auto;
+  padding: 10px;
+}
+
+/* 圖片輪播 */
+.hobby-slideshow {
+  position: relative;
+  width: 100%;
+  max-width: 400px; /* 控制圖片大小 */
+  height: 250px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.hobby-slideshow img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 保持比例 */
+  opacity: 0;
+  transition: opacity 0.5s ease-in-out;
+}
+
+.hobby-slideshow img.active {
+  opacity: 1;
+}
+
+/* 文字描述 */
+.hobby-text {
+  margin-top: 15px;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+  background: rgba(255,255,255,0.7);
+  padding: 10px 15px;
+  border-radius: 8px;
+  max-width: 90%;
+}
+
+#about {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px 60px;
+  gap: 20px;
+}
+
+#about .about-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0; /* 移除多餘內距 */
+}
+
+#about .about-left,
+#about .about-right {
+  flex: 1;
+  min-width: 300px;
+}
+
+
+/* 修正 section 間距統一 */
+section {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  padding: 60px 40px;
+  margin: 60px auto;
+  max-width: 1300px;
+}
+
+
+
+

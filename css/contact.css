@@ -1,0 +1,9 @@
+.contact a {
+  color: var(--morandi-blue);
+  text-decoration: none;
+}
+
+
+.contact a:hover {
+  color: var(--soft-gold);
+}

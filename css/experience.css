@@ -1,0 +1,100 @@
+/* ==== Experience 主體 ==== */
+.experience {
+  background: #a5cdcf62;
+}
+.experience h2 {
+  color: var(--morandi-blue);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* ==== Timeline 線 ==== */
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translateX(-50%);
+  width: 3px;
+  height: 100%;
+  background: var(--morandi-blue);
+  opacity: 0.4;
+}
+
+/* ==== Timeline Item ==== */
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 20px 40px;
+  box-sizing: border-box;
+}
+
+/* 左右交錯 */
+.timeline-item.left { left: 0; text-align: right; }
+.timeline-item.right { left: 50%; }
+
+/* 年份圓點 */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  width: 18px;
+  height: 18px;
+  background: var(--morandi-blue);
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.timeline-item.left::before { right: -9px; }
+.timeline-item.right::before { left: -9px; }
+
+/* ==== 卡片 ==== */
+.timeline-content {
+  background: #fff;
+  padding: 18px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+/* 滑過亮起效果 */
+.timeline-content:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  background: #ffffff;
+}
+
+/* 年份文字 */
+.timeline-date {
+  font-weight: bold;
+  color: var(--morandi-blue);
+  margin-bottom: 10px;
+}
+
+/* RWD：手機版變直式 */
+@media (max-width: 768px) {
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item,
+  .timeline-item.left,
+  .timeline-item.right {
+    width: 100%;
+    padding-left: 50px;
+    text-align: left;
+    left: 0;
+  }
+
+  .timeline-item::before {
+    left: 20px !important;
+  }
+}

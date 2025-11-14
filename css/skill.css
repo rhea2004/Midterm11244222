@@ -1,0 +1,89 @@
+.skills-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  margin-top: 40px;
+}
+
+.skills h2 {
+  color: var(--morandi-blue);
+  margin-bottom: 40px;
+}
+
+.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: conic-gradient(var(--morandi-blue) 0deg, #ddd 0deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.circle::before {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: var(--light-gray);
+  border-radius: 50%;
+}
+
+.circle span {
+  position: relative;
+  font-size: 1.4em;
+  font-weight: 600;
+  color: var(--morandi-blue);
+}
+/* 上半部圓圈技能 */
+.circle-skills {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  margin-bottom: 60px;
+}
+
+/* 下半部卡片技能 */
+.skills-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.skill-card {
+  display: flex;
+  align-items: center;
+  background: #fafafa;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 420px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.skill-card img {
+  width: 60px;
+  height: 60px;
+  margin-right: 20px;
+}
+
+.card-text h3 {
+  margin: 0;
+  font-size: 1.2em;
+  color: #333;
+}
+
+.card-text p {
+  margin-top: 8px;
+  color: #666;
+  font-size: 0.95em;
+  line-height: 1.5;
+}

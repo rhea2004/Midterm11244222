@@ -1,0 +1,182 @@
+/* 作品集區域 */
+.portfolio {
+  background: #F4F6F6;
+  padding-bottom: 80px;
+}
+
+.portfolio h2 {
+  color: var(--morandi-blue);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* 整個作品集容器 */
+.coverflow-container {
+  width: 100%;
+  height: 600px; /* 因為圖片變大 → 高度稍微加高 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: 20px;
+}
+
+/* 圖片排版區 */
+.coverflow {
+  width: 85%;
+  height: 380px; /* 對應新的圖片大小 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+/* 共同樣式 */
+.coverflow-item {
+  position: absolute;
+  transition: all 0.35s ease;
+}
+
+.coverflow-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* ★中間主圖片（放大 ×1 倍） */
+.coverflow-item.active {
+  width: 520px;
+  height: 330px;
+  z-index: 3;
+  transform: translateX(0);
+}
+
+/* ★左右縮圖（放大一點） */
+.coverflow-item.left,
+.coverflow-item.right {
+  width: 280px;
+  height: 190px;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+/* ★左圖位置（往外分得更開） */
+.coverflow-item.left {
+  transform: translateX(-380px);
+}
+
+/* ★右圖位置（往外分得更開） */
+.coverflow-item.right {
+  transform: translateX(380px);
+}
+
+/* 介紹卡片 */
+.coverflow-info {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.coverflow-info h3 {
+  margin-bottom: 10px;
+}
+
+.coverflow-controls {
+  margin-top: 20px;
+}
+
+.coverflow-controls button {
+  padding: 8px 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  background: #333;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+/* 🎯 中間主圖片（最前面）陰影加深 */
+.coverflow-item.active img {
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.35),
+    0 4px 15px rgba(0, 0, 0, 0.25);
+  transform: scale(1.02); /* 更有視覺突出感 */
+}
+
+/* 🎯 左右小圖：透明度降低 + 灰階化 */
+.coverflow-item.left img,
+.coverflow-item.right img {
+  opacity: 0.55; /* 整體透明度降低 */
+  filter: grayscale(85%); /* 幾乎變灰 */
+  transition: all 0.35s ease;
+}
+
+/* 小圖 hover 時稍微亮一點（讓使用者知道能點/能切換） */
+.coverflow-item.left:hover img,
+.coverflow-item.right:hover img {
+  opacity: 0.8;
+  filter: grayscale(40%);
+  transform: scale(1.03);
+}
+
+/* 保持大小設定（不動原本你要的尺寸） */
+.coverflow-item.active {
+  width: 520px;
+  height: 330px;
+  z-index: 3;
+}
+.coverflow-item.left,
+.coverflow-item.right {
+  width: 280px;
+  height: 190px;
+}
+
+/* 左右位置 */
+.coverflow-item.left {
+  transform: translateX(-380px);
+}
+.coverflow-item.right {
+  transform: translateX(380px);
+}
+
+/* ===========================
+   📌 Coverflow 切換動畫
+   =========================== */
+
+/* 中間主圖片滑動動畫 */
+.coverflow-item img.animate-out-left {
+  animation: slideOutLeft 0.45s ease forwards;
+}
+.coverflow-item img.animate-in-right {
+  animation: slideInRight 0.45s ease forwards;
+}
+
+@keyframes slideOutLeft {
+  0% { transform: translateX(0) scale(1); opacity: 1; }
+  100% { transform: translateX(-120px) scale(0.8); opacity: 0; }
+}
+
+@keyframes slideInRight {
+  0% { transform: translateX(120px) scale(0.8); opacity: 0; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+/* 右 → 左切換（上一頁） */
+.coverflow-item img.animate-out-right {
+  animation: slideOutRight 0.45s ease forwards;
+}
+.coverflow-item img.animate-in-left {
+  animation: slideInLeft 0.45s ease forwards;
+}
+
+@keyframes slideOutRight {
+  0% { transform: translateX(0) scale(1); opacity: 1; }
+  100% { transform: translateX(120px) scale(0.8); opacity: 0; }
+}
+
+@keyframes slideInLeft {
+  0% { transform: translateX(-120px) scale(0.8); opacity: 0; }
+  100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+
